@@ -128,3 +128,6 @@ If you find a problem or have an idea for improving DataValue, feel free to open
 ---
 
 *DataValue — Make every megabyte count.*
+## Application Screenshot
+
+![DataValue Dashboard](datavalue-dashboard.png)
